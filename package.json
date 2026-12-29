@@ -1,0 +1,12 @@
+{
+  "name": "principles-of-reactive-programming-in-rxjs",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "lesson": "node course.js",
+    "test": "node course.js --test"
+  },
+  "dependencies": {
+    "rxjs": "^7.8.2"
+  }
+}
