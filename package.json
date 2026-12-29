@@ -3,10 +3,19 @@
   "private": true,
   "type": "module",
   "scripts": {
+    "dev": "vitepress dev",
+    "build": "vitepress build",
+    "build:pages": "vitepress build --base /rxjs-principles-of-reactive-programming/ && node check-pages.js",
+    "preview": "vitepress preview",
     "lesson": "node course.js",
     "test": "node course.js --test"
   },
   "dependencies": {
     "rxjs": "^7.8.2"
+  },
+  "devDependencies": {
+    "vite": "8.4.6",
+    "vitepress": "2.0.0-alpha.21",
+    "vue": "^3.5.48"
   }
 }

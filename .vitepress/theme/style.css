@@ -1,0 +1,23 @@
+:root {
+  --vp-c-brand-1: #aa1260;
+  --vp-c-brand-2: #99114f;
+  --vp-c-brand-3: #b51767;
+  --vp-c-brand-soft: #d519791a;
+}
+.dark {
+  --vp-c-brand-1: #ffa4d5;
+  --vp-c-brand-2: #cc2979;
+}
+.VPHome .VPHero .image-container {
+  transform: none;
+  height: 100%;
+  width: 100%;
+}
+.VPHome .VPHero .image { margin: 0; order: 3; }
+@media (min-width: 60rem) {
+  .VPHome .VPHero .main { width: 52%; }
+}
+@media (max-width: 59.99rem) {
+  .VPHome .VPHero .demo { margin: 32px auto 0; }
+}
+.vp-doc details summary { cursor: pointer; color: var(--vp-c-brand-1); }

@@ -2,14 +2,24 @@
 
 How do you turn a button click, a changing account balance or a delayed network reply into a program you can reason about? This course follows the supplied Scala lectures through those examples using **JavaScript and RxJS 7**.
 
-[Start with the click counter](lessons/3.1.md) · [Try the clock example](lessons/6.10.md) · [Browse the Scala transcripts](transcripts/)
+[Read the course on netxpert.ch](https://netxpert.ch/rxjs-principles-of-reactive-programming/) · [Start with the click counter](lessons/3.1.md) · [Try the clock example](lessons/6.10.md) · [Browse the Scala transcripts](transcripts/)
 
-## Run a lesson
+## Browse the course locally
 
-Use Node.js 22 or newer with npm. You should be comfortable with JavaScript functions, arrays and basic objects. No Scala installation or prior RxJS experience is required.
+Use Node.js 22.12+ or 24 LTS with npm. You should be comfortable with JavaScript functions, arrays and basic objects. No Scala installation or prior RxJS experience is required.
 
 ```sh
 npm ci
+npm run dev
+```
+
+Open the local URL printed by VitePress. Use search or the module sidebar to find a lesson. The previous and next links follow the course order. To preview the static site, run `npm run build` followed by `npm run preview`. VitePress writes the site to `.vitepress/dist`.
+
+## Run a lesson
+
+In a second terminal, run the first lesson or check every example.
+
+```sh
 npm run lesson -- 3.1
 npm test
 ```
@@ -76,6 +86,10 @@ The 36 files represent 31 distinct lectures. Lessons 5.11 through 5.15 each link
 | Future | Promise, `from`, `defer` | Should each subscription start fresh work? |
 | Promise | Executor with resolve and reject | Who can settle the result? |
 | Observable | `Observable` and `Subscription` | What releases resources when the listener leaves? |
+
+## Publishing
+
+The [netxpert.ch portfolio workflow](https://github.com/hansschenker/hansschenker.github.io/actions/workflows/pages.yml) checks out this repository's `main` branch and builds the course under `/rxjs-principles-of-reactive-programming/`. After pushing course changes, run that workflow to refresh the live site. Use `npm run build:pages` to check the production paths locally.
 
 ## Credits
 
